@@ -1,0 +1,144 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="532px" height="152px" viewBox="-0.5 -0.5 532 152" content="&lt;mxfile&gt;&lt;diagram id=&quot;M2vsT9WLULh304s3sofV&quot; name=&quot;Page-1&quot;&gt;zVhNc5swEP01XDOAjAnH+IP20GYy9aHtqSODDJoIRIUc7Pz6Skh849RObMc+JNJjhXb37VsBBpgnuy8MZvF3GiJi2Ga4M8DCsG3HdcRfCewV4Jq2AiKGQwVZDbDCr0iDpka3OER5x5BTSjjOumBA0xQFvINBxmjRNdtQ0t01gxEaAKsAkiH6E4c8Vui9Yzb4V4SjuNrZMvWVBFbGGshjGNKiBYGlAeaMUq5GyW6OiMxdlRe1zj9wtXaMoZQfs0Dn/QWSrY5tNf+xXD5q7/i+CrmIMUerDAZyXghWDTCLeULEzBJDfRvEONoddMWqAxSFgWiCONsLk2qBq3Oy782LJsVWlbe4ld6JxqBmNapv3QQuBjr28TyAQR4Me0rEBrMNFe6LGlGRC/TvVpIzm9Mtw4iJS4+oaOCy6ghlHVvDBmb5a0PTSP8vt1l30t2y6tlvmPDnz3q72ci91VoR3Lp/P4Epzyv4ND43mJB5HQfwfU/8zsNzzZfm2TavyLM3wnMvMygUWtdTynhMI5pCsmzQTp5Ejn2YYCKD6ZaEuthKoi4BMENp+CC7kIBTmiKF+Fg6vSiv7zD/Jcd3tqOnv/V+crzYtewWez1RcUjn3+ZFxCrc1MVsT3T3hCxC2sodZ48hAjl+6d59jIpyqYgP7lsGGcUpz1t3fpJAUxSTflFMnW7f6tmD+zftxUB50BRFHcpRdTL5Xz84UuQn9I1BP1CACBuxqwve86TkzyP4ifWJgrfGmLxhxV9a8M5Q8NYB+o5W/LFcODcjqjUMnnEaXV1W0+nM9v3zyMrpt8Crysq8DVkJt1u6kdNaOHLSKKecfUw67lA64Bxn5eBws70es33GlAt6VY+0084596Ak8wymRz6Tvk/FB6RJcBj+2ZBtHp8kyxpWfr9TrScUoV/+xh6VNX4GiQO7VwjekRIH55D48N3wc0/OgMA8x0Hn8LS6XcC9Qhuwqi8OrT4wuUgfmPYfii/XB6qgPnw2v6XqvICZPHIved7emIInnvOJCh7r7r18yuhwAMk3uEbkieaYY5qKS2vKOU26ya1sHwiOpA2nMvtQzwIk31TkycEZfUZVQvXzbi/Hpjlb+rY0jmEmXUl2kfxUeAdftwzdFZQ9i7ceRsse8q7GcQ7yAOiS53oD8sAId/bp3Ilp89FP6bf5cgqW/wA=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <g>
+        <rect x="0" y="0" width="120" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 20px; margin-left: 1px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                SCREEN
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="60" y="24" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
+                    SCREEN
+                </text>
+            </switch>
+        </g>
+        <rect x="70" y="30" width="120" height="40" fill="#ff9999" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 50px; margin-left: 71px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font color="#000000" face="Courier New">
+                                    <b style="">
+                                        front_buffer
+                                    </b>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="54" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
+                    front_buffer
+                </text>
+            </switch>
+        </g>
+        <path d="M 270 70 L 270.03 85.05 Q 270.05 95.05 260.05 95.05 L 220.05 95.05 Q 210.05 95.05 210.05 105.05 L 210.05 120" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <rect x="240" y="30" width="120" height="40" fill="#99ff99" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 50px; margin-left: 241px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font face="Courier New" color="#000000">
+                                    <b>
+                                        inter_buffer
+                                    </b>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="300" y="54" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
+                    inter_buffer
+                </text>
+            </switch>
+        </g>
+        <path d="M 470 70 L 470.03 85.05 Q 470.05 95.05 460.05 95.05 L 395 95.05 Q 385 95.05 385 105.05 L 385 120" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <rect x="410" y="30" width="120" height="40" fill="#66b2ff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 50px; margin-left: 411px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font face="Courier New" color="#000000">
+                                    <b>
+                                        backing_buffer
+                                    </b>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="470" y="54" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
+                    backing_buffer
+                </text>
+            </switch>
+        </g>
+        <path d="M 210.05 120 L 210.05 105.05 Q 210.05 95.05 200.05 95.05 L 140.05 95.05 Q 130.05 95.05 130.03 85.71 L 130.01 76.37" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 130 71.12 L 133.52 78.11 L 130.01 76.37 L 126.52 78.13 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <rect x="150" y="120" width="120" height="30" fill="#ffffff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 135px; margin-left: 151px;">
+                        <div data-drawio-colors="color: #FFFFFF; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: &quot;Courier New&quot;; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <span style="">
+                                    <font color="#000000">
+                                        <b>
+                                            lidd_flush
+                                        </b>
+                                    </font>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="210" y="139" fill="#FFFFFF" font-family="Courier New" font-size="12px" text-anchor="middle">
+                    lidd_flush
+                </text>
+            </switch>
+        </g>
+        <path d="M 385 120 L 385 105.05 Q 385 95.05 375 95.05 L 340.05 95.05 Q 330.05 95.05 330.03 85.71 L 330.01 76.37" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 330 71.12 L 333.52 78.11 L 330.01 76.37 L 326.52 78.13 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <rect x="325" y="120" width="120" height="30" fill="#ffffff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
+            <switch>
+                <foreignObject pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 135px; margin-left: 326px;">
+                        <div data-drawio-colors="color: #FFFFFF; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: &quot;Courier New&quot;; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font color="#000000">
+                                    <b>
+                                        lidd_swap_buf
+                                    </b>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="385" y="139" fill="#FFFFFF" font-family="Courier New" font-size="12px" text-anchor="middle">
+                    lidd_swap_buf
+                </text>
+            </switch>
+        </g>
+        <path d="M 263.02 110.31 C 263 109.96 263.16 109.62 263.46 109.38 C 263.76 109.13 264.17 109 264.59 109.01 L 291.41 109.01 C 291.84 109 292.25 109.13 292.54 109.38 C 292.84 109.62 293 109.96 292.98 110.31 L 292.98 127.81 C 292.88 128.47 292.22 128.97 291.41 129 L 264.53 129 C 263.75 128.95 263.12 128.45 263.02 127.81 Z M 270.57 116.26 L 272.23 117.33 L 272.05 118.47 L 270.15 119.09 L 270.75 121.25 L 272.9 121.03 L 273.71 121.97 L 272.93 123.51 L 275.16 124.66 L 276.46 123.29 L 277.91 123.44 L 278.67 125 L 281.26 124.51 L 281.02 122.72 L 282.14 121.97 L 283.92 122.74 L 285.43 120.86 L 283.68 119.74 L 283.86 118.62 L 285.83 118 L 285.25 115.87 L 282.99 116.07 L 282.2 115.22 L 283.02 113.58 L 280.75 112.49 L 279.33 113.88 L 277.94 113.71 L 277.07 112.12 L 274.56 112.66 L 274.8 114.4 L 273.86 115.07 L 271.93 114.4 Z M 274.38 119.17 C 274.08 117.96 274.69 116.73 275.93 116.04 C 277.17 115.36 278.8 115.36 280.04 116.04 C 281.28 116.73 281.9 117.96 281.6 119.17 C 281.24 120.58 279.74 121.59 277.99 121.59 C 276.24 121.59 274.73 120.58 274.38 119.17 Z M 276.79 119.12 C 277.03 119.48 277.49 119.7 277.99 119.7 C 278.48 119.7 278.94 119.48 279.18 119.12 C 279.49 118.65 279.35 118.06 278.85 117.72 C 278.35 117.38 277.62 117.38 277.12 117.72 C 276.62 118.06 276.48 118.65 276.79 119.12 Z" fill="#00bef2" stroke="none" pointer-events="all"/>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
