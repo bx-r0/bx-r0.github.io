@@ -22,8 +22,8 @@
                 </text>
             </switch>
         </g>
-        <path d="M 384 96 L 493.63 96" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 498.88 96 L 491.88 99.5 L 493.63 96 L 491.88 92.5 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 384 96 L 493.63 96" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 498.88 96 L 491.88 99.5 L 493.63 96 L 491.88 92.5 Z" fill="#ffffff" stroke="#ffffff" stroke-miterlimit="10" pointer-events="all"/>
         <rect x="0" y="0" width="384" height="192" fill="#3399ff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)">
             <switch>

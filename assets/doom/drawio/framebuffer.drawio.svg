@@ -39,7 +39,7 @@
                 </text>
             </switch>
         </g>
-        <path d="M 270 70 L 270.03 85.05 Q 270.05 95.05 260.05 95.05 L 220.05 95.05 Q 210.05 95.05 210.05 105.05 L 210.05 120" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 270 70 L 270.03 85.05 Q 270.05 95.05 260.05 95.05 L 220.05 95.05 Q 210.05 95.05 210.05 105.05 L 210.05 120" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="stroke"/>
         <rect x="240" y="30" width="120" height="40" fill="#99ff99" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
             <switch>
@@ -61,7 +61,7 @@
                 </text>
             </switch>
         </g>
-        <path d="M 470 70 L 470.03 85.05 Q 470.05 95.05 460.05 95.05 L 395 95.05 Q 385 95.05 385 105.05 L 385 120" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 470 70 L 470.03 85.05 Q 470.05 95.05 460.05 95.05 L 395 95.05 Q 385 95.05 385 105.05 L 385 120" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="stroke"/>
         <rect x="410" y="30" width="120" height="40" fill="#66b2ff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
             <switch>
@@ -83,8 +83,8 @@
                 </text>
             </switch>
         </g>
-        <path d="M 210.05 120 L 210.05 105.05 Q 210.05 95.05 200.05 95.05 L 140.05 95.05 Q 130.05 95.05 130.03 85.71 L 130.01 76.37" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 130 71.12 L 133.52 78.11 L 130.01 76.37 L 126.52 78.13 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 210.05 120 L 210.05 105.05 Q 210.05 95.05 200.05 95.05 L 140.05 95.05 Q 130.05 95.05 130.03 85.71 L 130.01 76.37" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 130 71.12 L 133.52 78.11 L 130.01 76.37 L 126.52 78.13 Z" fill="#ffffff" stroke="#ffffff" stroke-miterlimit="10" pointer-events="all"/>
         <rect x="150" y="120" width="120" height="30" fill="#ffffff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
             <switch>
@@ -108,8 +108,8 @@
                 </text>
             </switch>
         </g>
-        <path d="M 385 120 L 385 105.05 Q 385 95.05 375 95.05 L 340.05 95.05 Q 330.05 95.05 330.03 85.71 L 330.01 76.37" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 330 71.12 L 333.52 78.11 L 330.01 76.37 L 326.52 78.13 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 385 120 L 385 105.05 Q 385 95.05 375 95.05 L 340.05 95.05 Q 330.05 95.05 330.03 85.71 L 330.01 76.37" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 330 71.12 L 333.52 78.11 L 330.01 76.37 L 326.52 78.13 Z" fill="#ffffff" stroke="#ffffff" stroke-miterlimit="10" pointer-events="all"/>
         <rect x="325" y="120" width="120" height="30" fill="#ffffff" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)scale(0.9999999999999999)">
             <switch>
