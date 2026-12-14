@@ -190,6 +190,8 @@ With that said, we're going rely on this vulnerability during exploitation as a 
 
 Before we move on to talk about exploitation techniques and shellcode development toolchains, we want to take a moment to discuss the debugging functionality of the SPA504G.
 
+> None of the content in this section is required to understand the rest of the blog post. Therefore feel free to skip to the [Exploitation](#exploitation) section below if this doesn't interest you.
+
 ### UART
 
 The first thing that stood out when opening up the device was the row of pin headers in the bottom left side of the board.
@@ -263,7 +265,7 @@ This UART debugging interface also gives access to the VxWorks' terminal, which 
 
 The console was useful, but clunky; so we searched for something with a little bit more power.
 
-## JTAG
+### JTAG
 
 Other interesting elements of the circuit board were the two banks of (albeit headless) pins:
 
